@@ -1,10 +1,15 @@
+# 直连
 HOST,vcards.metowolf.com,DIRECT
 HOST-SUFFIX,tailscale.com,DIRECT
 HOST-SUFFIX,syncthing.net,DIRECT
+
+# 代理
 # 雷鸣开源的网页自动翻译接口
 HOST-SUFFIX,zvo.cn,OutSide
 # 波仔分享
 HOST-SUFFIX,v2rayssr.com,OutSide
+
+# 屏蔽
 # 农行VPN检测
 HOST-SUFFIX,msmp.abchina.com.cn,REJECT
 # 哔哩哔哩-pcdn偷跑
