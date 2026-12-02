@@ -5,3 +5,11 @@ HOST-SUFFIX,syncthing.net,DIRECT
 HOST-SUFFIX,zvo.cn,OutSide
 # 波仔分享
 HOST-SUFFIX,v2rayssr.com,OutSide
+# 农行VPN检测
+HOST-SUFFIX,msmp.abchina.com.cn,REJECT
+# 哔哩哔哩-pcdn偷跑
+HOST-WILDCARD,*pcdn*.biliapi.net,REJECT
+HOST-SUFFIX,mcdn.bilivideo.cn,REJECT
+HOST-SUFFIX,mcdn.bilivideo.com,REJECT
+HOST-SUFFIX,szbdyd.com,REJECT
+HOST-SUFFIX,mountaintoys.cn,REJECT
