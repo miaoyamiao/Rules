@@ -1,5 +1,7 @@
-# 规则名称: CustomDirect
-# 规则统计: 6
 HOST,vcards.metowolf.com,DIRECT
 HOST-SUFFIX,tailscale.com,DIRECT
 HOST-SUFFIX,syncthing.net,DIRECT
+# 雷鸣开源的网页自动翻译接口
+HOST-SUFFIX,zvo.cn,OutSide
+# 波仔分享
+HOST-SUFFIX,v2rayssr.com,OutSide
