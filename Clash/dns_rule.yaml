@@ -6,8 +6,8 @@ rules:
   - IP-CIDR,223.6.6.6/32,DIRECT,no-resolve
 
   # 国外 DNS：明确使用故障切换代理组
-  - DOMAIN-SUFFIX,dns.google,Failover
-  - DOMAIN-SUFFIX,cloudflare-dns.com,Failover
-  - DOMAIN-SUFFIX,dns.quad9.net,Failover
-  - IP-CIDR,8.8.8.8/32,Failover,no-resolve
-  - IP-CIDR,1.1.1.1/32,Failover,no-resolve
+  - DOMAIN-SUFFIX,dns.google,Proxy
+  - DOMAIN-SUFFIX,cloudflare-dns.com,Proxy
+  - DOMAIN-SUFFIX,dns.quad9.net,Proxy
+  - IP-CIDR,8.8.8.8/32,Proxy,no-resolve
+  - IP-CIDR,1.1.1.1/32,Proxy,no-resolve
