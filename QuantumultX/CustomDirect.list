@@ -12,15 +12,13 @@ HOST-SUFFIX,mcdn.bilivideo.com,REJECT
 HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
 
-# 直连
-HOST,vcards.metowolf.com,DIRECT
-HOST-SUFFIX,tailscale.com,DIRECT
-HOST-SUFFIX,syncthing.net,DIRECT
-
 # 代理
 # 雷鸣开源的网页自动翻译接口
 HOST-SUFFIX,zvo.cn,OutSide
 # 波仔分享
 HOST-SUFFIX,v2rayssr.com,OutSide
 
-
+# 直连
+HOST,vcards.metowolf.com,DIRECT
+HOST-SUFFIX,tailscale.com,DIRECT
+HOST-SUFFIX,syncthing.net,DIRECT
