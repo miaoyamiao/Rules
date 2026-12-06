@@ -18,3 +18,7 @@ HOST-SUFFIX,mcdn.bilivideo.cn,REJECT
 HOST-SUFFIX,mcdn.bilivideo.com,REJECT
 HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
+
+dns.weixin.qq.com
+dns.weixin.qq.com.cn
+httpdns.kg.qq.com
