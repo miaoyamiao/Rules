@@ -1,0 +1,24 @@
+# REJECT
+# 腾讯 HTTPDNS
+HOST-SUFFIX,dns.weixin.qq.com,REJECT
+HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
+HOST-SUFFIX,httpdns.kg.qq.com,REJECT
+# 农行VPN检测
+HOST-SUFFIX,msmp.abchina.com.cn,REJECT
+# 哔哩哔哩-pcdn偷跑
+HOST-WILDCARD,*pcdn*.biliapi.net,REJECT
+HOST-SUFFIX,mcdn.bilivideo.cn,REJECT
+HOST-SUFFIX,mcdn.bilivideo.com,REJECT
+HOST-SUFFIX,szbdyd.com,REJECT
+HOST-SUFFIX,mountaintoys.cn,REJECT
+
+# PROXY
+# 雷鸣开源的网页自动翻译接口
+HOST-SUFFIX,zvo.cn,OutSide
+# 波仔分享
+HOST-SUFFIX,v2rayssr.com,OutSide
+
+# DIRECT
+HOST,vcards.metowolf.com,DIRECT
+HOST-SUFFIX,tailscale.com,DIRECT
+HOST-SUFFIX,syncthing.net,DIRECT
