@@ -1,4 +1,8 @@
 # 拦截
+# 腾讯 HTTPDNS
+HOST-SUFFIX,dns.weixin.qq.com,REJECT
+HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
+HOST-SUFFIX,httpdns.kg.qq.com,REJECT
 # 农行VPN检测
 HOST-SUFFIX,msmp.abchina.com.cn,REJECT
 # 哔哩哔哩-pcdn偷跑
@@ -7,10 +11,6 @@ HOST-SUFFIX,mcdn.bilivideo.cn,REJECT
 HOST-SUFFIX,mcdn.bilivideo.com,REJECT
 HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
-# 腾讯 HTTPDNS
-HOST-SUFFIX,dns.weixin.qq.com,REJECT
-HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
-HOST-SUFFIX,httpdns.kg.qq.com,REJECT
 
 # 直连
 HOST,vcards.metowolf.com,DIRECT
