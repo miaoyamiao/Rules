@@ -1,24 +1,37 @@
-# REJECT
+# 【拦截规则】
+
 # 腾讯 HTTPDNS
 HOST-SUFFIX,dns.weixin.qq.com,REJECT
 HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
 HOST-SUFFIX,httpdns.kg.qq.com,REJECT
-# 农行VPN检测
+
+# 农业银行 VPN 检测
 HOST-SUFFIX,msmp.abchina.com.cn,REJECT
-# 哔哩哔哩-pcdn偷跑
+
+# 哔哩哔哩 PCDN
 HOST-WILDCARD,*pcdn*.biliapi.net,REJECT
 HOST-SUFFIX,mcdn.bilivideo.cn,REJECT
 HOST-SUFFIX,mcdn.bilivideo.com,REJECT
 HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
 
-# PROXY
-# 雷鸣开源的网页自动翻译接口
+
+# 【代理规则】
+
+# 网页自动翻译
 HOST-SUFFIX,zvo.cn,OutSide
-# 波仔分享
+
+# 代理服务分享
 HOST-SUFFIX,v2rayssr.com,OutSide
 
-# DIRECT
+
+# 【直连规则】
+
+# 名片解析
 HOST,vcards.metowolf.com,DIRECT
+
+# 远程组网
 HOST-SUFFIX,tailscale.com,DIRECT
+
+# 文件同步
 HOST-SUFFIX,syncthing.net,DIRECT
