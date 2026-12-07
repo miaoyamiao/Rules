@@ -1,37 +1,36 @@
+# 名称: 自定义网络分流
+# 描述: HTTPDNS、PCDN 拦截及指定服务代理与直连
+# 作者: 自定义
+# 规则类型: Quantumult X
+#
+# 规则统计:
+# HOST: 1
+# HOST-SUFFIX: 12
+# HOST-WILDCARD: 1
+# 总计: 14
+#
 # 【拦截规则】
+# 拦截指定 HTTPDNS、银行 VPN 检测及哔哩哔哩 PCDN 服务
 
-# 腾讯 HTTPDNS
 HOST-SUFFIX,dns.weixin.qq.com,REJECT
 HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
 HOST-SUFFIX,httpdns.kg.qq.com,REJECT
-
-# 农业银行 VPN 检测
 HOST-SUFFIX,msmp.abchina.com.cn,REJECT
-
-# 哔哩哔哩 PCDN
 HOST-WILDCARD,*pcdn*.biliapi.net,REJECT
 HOST-SUFFIX,mcdn.bilivideo.cn,REJECT
 HOST-SUFFIX,mcdn.bilivideo.com,REJECT
 HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
 
-
 # 【代理规则】
+# 指定网页翻译服务及代理服务分享站点通过代理访问
 
-# 网页自动翻译
 HOST-SUFFIX,zvo.cn,OutSide
-
-# 代理服务分享
 HOST-SUFFIX,v2rayssr.com,OutSide
 
-
 # 【直连规则】
+# 指定名片解析、远程组网及文件同步服务直连
 
-# 名片解析
 HOST,vcards.metowolf.com,DIRECT
-
-# 远程组网
 HOST-SUFFIX,tailscale.com,DIRECT
-
-# 文件同步
 HOST-SUFFIX,syncthing.net,DIRECT
