@@ -17,10 +17,10 @@ IP-CIDR,223.5.5.5/32,DIRECT
 IP-CIDR,223.6.6.6/32,DIRECT
 
 # 【国外 DNS】
-# 国外 DNS 服务及 IP 地址，通过 Proxy 故障切换策略组
+# 国外 DNS 服务及 IP 地址，通过 OutSide 故障切换策略组
 
-HOST-SUFFIX,dns.google,Proxy
-HOST-SUFFIX,cloudflare-dns.com,Proxy
-HOST-SUFFIX,dns.quad9.net,Proxy
-IP-CIDR,8.8.8.8/32,Proxy
-IP-CIDR,1.1.1.1/32,Proxy
+HOST-SUFFIX,dns.google,OutSide
+HOST-SUFFIX,cloudflare-dns.com,OutSide
+HOST-SUFFIX,dns.quad9.net,OutSide
+IP-CIDR,8.8.8.8/32,OutSide
+IP-CIDR,1.1.1.1/32,OutSide
