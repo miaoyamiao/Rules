@@ -5,8 +5,8 @@
 #
 # 规则统计:
 # HOST-SUFFIX: 5
-# IP-CIDR: 5
-# 总计: 10
+# IP-CIDR: 2
+# 总计: 12
 #
 # 【国内 DNS】
 # 国内 DNS 服务及 IP 地址，强制直连
@@ -16,6 +16,8 @@ HOST-SUFFIX,dns.alidns.com,DIRECT
 IP-CIDR,119.29.29.29/32,DIRECT
 IP-CIDR,223.5.5.5/32,DIRECT
 IP-CIDR,223.6.6.6/32,DIRECT
+IP-CIDR,61.134.1.5/32,DIRECT
+IP-CIDR,218.30.19.50/32,DIRECT
 
 # 【国外 DNS】
 # 国外 DNS 服务及 IP 地址，通过 OutSide 故障切换策略组
