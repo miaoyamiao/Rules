@@ -1,7 +1,15 @@
-# HTTPDNS - MetaCubeX category-httpdns-cn
-# POLICY: REJECT
-# TOTAL: 50
-
+# 名称: 中国 HTTPDNS
+# 描述: 国内 HTTPDNS 服务拦截规则
+# 作者: v2fly
+# 仓库: https://github.com/v2fly/domain-list-community
+# 上游文件: data/category-httpdns-cn
+#
+# 规则统计:
+# HOST-SUFFIX: 50
+# 总计: 50
+#
+# 上游规则
+# 来源: v2fly/domain-list-community
 HOST-SUFFIX,httpdns-api.aliyuncs.com,REJECT
 HOST-SUFFIX,httpdns-sc.aliyuncs.com,REJECT
 HOST-SUFFIX,httpdns.alicdn.com,REJECT
@@ -52,3 +60,7 @@ HOST-SUFFIX,httpdns.volcengineapi.com,REJECT
 HOST-SUFFIX,httpdns.yunxindns.com,REJECT
 HOST-SUFFIX,httpdns.zhihu.com,REJECT
 HOST-SUFFIX,httpdns.zybang.com,REJECT
+#
+# 自定义规则
+# 个人添加的规则放在上游规则之后
+# 与上游规则分开管理，避免同步更新时被覆盖
