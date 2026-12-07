@@ -1,0 +1,26 @@
+# 名称: DNS 服务分流
+# 描述: 国内 DNS 直连，国外 DNS 通过代理访问
+# 作者: 自定义
+# 规则类型: Quantumult X
+#
+# 规则统计:
+# HOST-SUFFIX: 4
+# IP-CIDR: 5
+# 总计: 9
+#
+# 【国内 DNS】
+# 国内 DNS 服务及 IP 地址，强制直连
+
+HOST-SUFFIX,doh.pub,DIRECT
+IP-CIDR,119.29.29.29/32,DIRECT
+IP-CIDR,223.5.5.5/32,DIRECT
+IP-CIDR,223.6.6.6/32,DIRECT
+
+# 【国外 DNS】
+# 国外 DNS 服务及 IP 地址，通过 Proxy 故障切换策略组
+
+HOST-SUFFIX,dns.google,Proxy
+HOST-SUFFIX,cloudflare-dns.com,Proxy
+HOST-SUFFIX,dns.quad9.net,Proxy
+IP-CIDR,8.8.8.8/32,Proxy
+IP-CIDR,1.1.1.1/32,Proxy
