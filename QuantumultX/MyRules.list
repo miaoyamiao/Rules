@@ -1,5 +1,5 @@
 # 名称: 自定义网络分流
-# 描述: HTTPDNS、PCDN 拦截及指定服务代理与直连
+# 描述: 自定义分流规则
 # 作者: 自定义
 # 规则类型: Quantumult X
 #
@@ -10,8 +10,6 @@
 # 总计: 14
 #
 # 【拦截规则】
-# 拦截指定 HTTPDNS、银行 VPN 检测及哔哩哔哩 PCDN 服务
-
 HOST-SUFFIX,dns.weixin.qq.com,REJECT
 HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
 HOST-SUFFIX,httpdns.kg.qq.com,REJECT
@@ -23,14 +21,10 @@ HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
 
 # 【代理规则】
-# 指定网页翻译服务及代理服务分享站点通过代理访问
-
 HOST-SUFFIX,zvo.cn,OutSide
 HOST-SUFFIX,v2rayssr.com,OutSide
 
 # 【直连规则】
-# 指定名片解析、远程组网及文件同步服务直连
-
 HOST,vcards.metowolf.com,DIRECT
 HOST-SUFFIX,tailscale.com,DIRECT
 HOST-SUFFIX,syncthing.net,DIRECT
