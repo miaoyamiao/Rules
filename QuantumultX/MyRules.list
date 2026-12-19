@@ -20,10 +20,6 @@ HOST-SUFFIX,mcdn.bilivideo.com,REJECT
 HOST-SUFFIX,szbdyd.com,REJECT
 HOST-SUFFIX,mountaintoys.cn,REJECT
 
-# 【代理规则】
-HOST-SUFFIX,zvo.cn,OutSide
-HOST-SUFFIX,v2rayssr.com,OutSide
-
 # 【直连规则】
 HOST,vcards.metowolf.com,DIRECT
 HOST-SUFFIX,tailscale.com,DIRECT
