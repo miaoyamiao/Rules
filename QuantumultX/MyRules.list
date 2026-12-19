@@ -2,13 +2,6 @@
 # 描述: 自定义分流规则
 # 作者: 自定义
 # 规则类型: Quantumult X
-#
-# 规则统计:
-# HOST: 1
-# HOST-SUFFIX: 12
-# HOST-WILDCARD: 1
-# 总计: 14
-#
 # 【拦截规则】
 HOST-SUFFIX,dns.weixin.qq.com,REJECT
 HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
