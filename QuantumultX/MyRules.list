@@ -3,8 +3,6 @@
 # 作者: 自定义
 # 规则类型: Quantumult X
 # 【拦截规则】
-HOST-SUFFIX,dns.weixin.qq.com,REJECT
-HOST-SUFFIX,dns.weixin.qq.com.cn,REJECT
 HOST-SUFFIX,httpdns.kg.qq.com,REJECT
 HOST-SUFFIX,msmp.abchina.com.cn,REJECT
 HOST-WILDCARD,*pcdn*.biliapi.net,REJECT
